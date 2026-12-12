@@ -1,0 +1,27 @@
+[
+    {
+        "id": 1,
+        "question": "Quelle est la durée de formation à l'ENSA après le baccalauréat ?",
+        "reference": "La formation à l'ENSA dure cinq ans, comprenant deux années préparatoires intégrées et trois années de cycle ingénieur."
+    },
+    {
+        "id": 2,
+        "question": "Quel diplôme obtient-on à la fin de la formation à l'ENSAM ?",
+        "reference": "La formation à l'ENSAM conduit au diplôme d'ingénieur d'État."
+    },
+    {
+        "id": 3,
+        "question": "Qu'est-ce que le concours TAFEM ?",
+        "reference": "Le TAFEM est le Test d'Admissibilité à la Formation en Management permettant de sélectionner les candidats pour l'accès aux ENCG."
+    },
+    {
+        "id": 4,
+        "question": "Que signifie APESA dans le parcours de formation à l'IAV Hassan II ?",
+        "reference": "APESA signifie Année Préparatoire aux Études Supérieures en Agriculture. Elle constitue la première année de formation à l'IAV Hassan II."
+    },
+    {
+        "id": 5,
+        "question": "Quel est le niveau de formation Technicien Spécialisé à l'OFPPT ?",
+        "reference": "Le niveau Technicien Spécialisé est une formation professionnelle généralement accessible aux titulaires du baccalauréat et dont la durée est de deux ans."
+    }
+]
